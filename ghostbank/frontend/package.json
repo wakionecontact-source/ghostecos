@@ -1,0 +1,11 @@
+{
+  "name": "ghostbank-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "GhostPay frontend — static ES-module SPA, no build step",
+  "scripts": {
+    "start": "node serve.js 8123",
+    "check": "node --check js/app.js"
+  }
+}

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#060716">
+  <meta name="description" content="GhostPay — внутренняя экономика GhostEcos: счета, переводы, активы и платежи.">
+  <title>GhostPay — GhostEcos</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#/wallet" aria-label="GhostPay — главная">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none"><path d="M16 3.5c-6.6 0-11 4.4-11 10.2 0 3.3 1.4 5.7 3.6 7.5-.3 1.9-1.4 3.2-2.9 4.2 2.6.4 4.9-.2 6.6-1.6 1.1.4 2.3.6 3.7.6 6.6 0 11-4.4 11-10.7S22.6 3.5 16 3.5Z" fill="currentColor" opacity=".9"/><circle cx="12.2" cy="14.6" r="1.7" fill="#0b0a1f"/><circle cx="19.8" cy="14.6" r="1.7" fill="#0b0a1f"/></svg>
+        </span>
+        <span class="brand-text"><b>GhostPay</b><small>GhostEcos ecosystem</small></span>
+      </a>
+
+      <div class="side-label">ЭКОСИСТЕМА</div>
+      <nav id="side-nav" class="nav-list" aria-label="Основная навигация"></nav>
+
+      <div class="sidebar-foot">
+        <div class="mode-card">
+          <span class="mode-dot" id="mode-dot"></span>
+          <div><b id="mode-title">Демо-режим</b><small id="mode-hint">данные в этом браузере</small></div>
+        </div>
+        <button class="ghost-btn" id="reset-demo" type="button" title="Вернуть демо-данные">Сбросить демо</button>
+      </div>
+    </aside>
+
+    <div class="workspace">
+      <header class="topbar">
+        <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="Открыть меню">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/></svg>
+        </button>
+        <div class="topbar-title"><span id="page-kicker">GhostPay</span><b id="page-title">Главная</b></div>
+        <div class="topbar-actions">
+          <div class="balance-pill" id="top-balance" title="Баланс Soul">
+            <span class="coin coin-soul">S</span><b>—</b>
+          </div>
+          <button class="icon-btn" id="refresh-btn" type="button" title="Обновить" aria-label="Обновить">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 11a8 8 0 1 0-2.3 6.2M20 5v6h-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="avatar-btn" id="avatar-btn" type="button" title="Профиль" aria-label="Профиль">Г</button>
+        </div>
+      </header>
+
+      <main id="view" class="view" tabindex="-1"></main>
+    </div>
+
+    <nav id="bottom-nav" class="bottom-nav" aria-label="Навигация"></nav>
+  </div>
+
+  <div class="scrim" id="scrim" hidden></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+  <div id="modal-root"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
