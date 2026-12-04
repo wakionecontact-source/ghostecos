@@ -2,7 +2,7 @@
 
 > **GhostEcos** — приватная экосистема цифровых сервисов (мессенджер, соцсеть, банк, ИИ и игры), альтернатива корпорациям, которые собирают данные о пользователях. Один аккаунт на всё. Без номера телефона и почты. Без рекламы и слежки. С офлайн-режимом в Android APK. Открытый код (PolyForm Noncommercial 1.0.0).
 
-**🌐 Демо:** https://ghostecos.duckdns.org  
+**🌐 Демо:** https://ghostecos.top (старый домен: https://ghostecos.duckdns.org) 
 **📦 Репозиторий:** https://github.com/wakionecontact-source/ghostecos  
 **💬 Поддержка:** https://t.me/waki_one
 
@@ -238,7 +238,7 @@ A: Да, в Android APK есть офлайн-режим.
 
 ### Регистрация
 
-1. Откройте https://ghostecos.duckdns.org.
+1. Откройте https://ghostecos.top/auth.
 2. Нажмите «Регистрация».
 3. Введите имя пользователя и пароль.
 4. Подтвердите возраст 18+.
@@ -345,8 +345,10 @@ uvicorn social_app:app --host 0.0.0.0 --port 8005
 
 ## Авторство и лицензия
 
-- Создатель: @waki_one (Telegram)
+- Создатель: @waki_ss (Telegram), @waki (GhostEcos)
+- Ссылки: t.me/waki_ss, ghostecos.top/u/waki
 - Лицензия: PolyForm Noncommercial 1.0.0 (версии до смены — AGPL-3.0, см. LICENSE)
+
 
 Читать, учиться и форкать — можно. Production-копии и коммерческое использование — только автор.
 
