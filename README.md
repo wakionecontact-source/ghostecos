@@ -2,7 +2,8 @@
 
 > **GhostEcos** — приватная экосистема цифровых сервисов (мессенджер, соцсеть, банк, ИИ и игры), альтернатива корпорациям, которые собирают данные о пользователях. Один аккаунт на всё. Без номера телефона и почты. Без рекламы и слежки. С офлайн-режимом в Android APK. Открытый код (PolyForm Noncommercial 1.0.0).
 
-**🌐 Демо:** https://ghostecos.top (старый домен: https://ghostecos.duckdns.org) 
+**🌐 Демо:** https://ghostecos.top (старый домен: https://ghostecos.duckdns.org)
+
 **📦 Репозиторий:** https://github.com/wakionecontact-source/ghostecos  
 **💬 Поддержка:** https://t.me/waki_one
 
