@@ -347,7 +347,7 @@ uvicorn social_app:app --host 0.0.0.0 --port 8005
 ## Авторство и лицензия
 
 - Создатель: @waki_ss (Telegram), @waki (GhostEcos)
-- Ссылки: t.me/waki_ss, ghostecos.top/u/waki
+- Ссылки: https://t.me/waki_ss, https://ghostecos.top/u/waki
 - Лицензия: PolyForm Noncommercial 1.0.0 (версии до смены — AGPL-3.0, см. LICENSE)
 
 
